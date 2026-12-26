@@ -1,0 +1,1001 @@
+Complaint_ID,Date,Category,Area,Department,Status,Priority,Resolution_Days
+SMC-10001,2024-04-12,Garbage,Althan,Water Works,Resolved,Medium,1
+SMC-10002,2025-03-11,Garbage,Udhna,Engineering,Pending,Medium,3
+SMC-10003,2024-09-27,Roads,Althan,Water Works,Resolved,Medium,1
+SMC-10004,2024-04-16,Drainage,Udhna,Health,Resolved,Medium,2
+SMC-10005,2024-03-12,Water,Vesu,Electrical,Resolved,Medium,7
+SMC-10006,2025-12-01,Garbage,Udhna,Electrical,Resolved,Low,2
+SMC-10007,2024-01-21,Water,Adajan,Health,Resolved,Medium,4
+SMC-10008,2025-09-06,Water,Adajan,Water Works,Resolved,High,5
+SMC-10009,2024-05-01,Roads,Varachha,Engineering,Pending,Medium,7
+SMC-10010,2025-04-11,Streetlights,Adajan,Water Works,Resolved,Low,2
+SMC-10011,2024-08-02,Streetlights,Pal,Health,Resolved,High,6
+SMC-10012,2024-11-26,Garbage,Udhna,Water Works,Pending,Low,6
+SMC-10013,2025-04-03,Roads,Adajan,Electrical,Resolved,Medium,1
+SMC-10014,2024-03-28,Streetlights,Vesu,Water Works,Resolved,Low,7
+SMC-10015,2025-01-07,Water,Althan,Health,Resolved,Low,1
+SMC-10016,2024-04-09,Garbage,Piplod,Electrical,Resolved,Medium,5
+SMC-10017,2025-10-25,Water,Althan,Water Works,Pending,High,5
+SMC-10018,2024-05-10,Water,Varachha,Water Works,Resolved,High,4
+SMC-10019,2025-10-23,Water,Althan,Electrical,In Progress,High,3
+SMC-10020,2024-11-04,Water,Udhna,Engineering,Resolved,Low,1
+SMC-10021,2024-12-09,Water,Varachha,Electrical,Resolved,Medium,5
+SMC-10022,2025-05-06,Garbage,Udhna,Engineering,Resolved,Medium,1
+SMC-10023,2025-02-17,Garbage,Vesu,Health,Resolved,Medium,5
+SMC-10024,2025-01-20,Drainage,Varachha,Health,Resolved,Low,2
+SMC-10025,2024-07-10,Streetlights,Katargam,Electrical,In Progress,High,1
+SMC-10026,2024-10-03,Roads,Pal,Electrical,Resolved,High,2
+SMC-10027,2024-06-09,Drainage,Pal,Health,Resolved,High,1
+SMC-10028,2025-04-04,Drainage,Udhna,Engineering,Resolved,Low,3
+SMC-10029,2024-11-09,Roads,Althan,Health,Resolved,Medium,4
+SMC-10030,2024-01-22,Drainage,Piplod,Electrical,Resolved,Medium,6
+SMC-10031,2024-09-09,Streetlights,Piplod,Health,Pending,High,6
+SMC-10032,2025-07-14,Drainage,Katargam,Electrical,Resolved,Medium,6
+SMC-10033,2025-04-19,Roads,Varachha,Electrical,Pending,High,2
+SMC-10034,2024-02-28,Roads,Katargam,Health,Resolved,Low,7
+SMC-10035,2025-05-25,Drainage,Katargam,Engineering,Pending,Low,5
+SMC-10036,2025-11-12,Roads,Althan,Water Works,Pending,Medium,6
+SMC-10037,2025-04-20,Roads,Piplod,Health,Resolved,Low,3
+SMC-10038,2025-11-30,Roads,Varachha,Water Works,Resolved,High,6
+SMC-10039,2024-07-08,Garbage,Vesu,Health,In Progress,Low,1
+SMC-10040,2025-11-17,Garbage,Althan,Water Works,Resolved,Low,2
+SMC-10041,2025-07-16,Drainage,Katargam,Engineering,In Progress,Medium,7
+SMC-10042,2025-07-20,Roads,Katargam,Engineering,Resolved,Low,1
+SMC-10043,2024-08-31,Roads,Vesu,Health,Resolved,Medium,7
+SMC-10044,2025-05-19,Water,Katargam,Electrical,Pending,Medium,1
+SMC-10045,2024-05-10,Drainage,Katargam,Water Works,In Progress,High,1
+SMC-10046,2025-04-29,Garbage,Katargam,Electrical,Resolved,Medium,4
+SMC-10047,2025-10-08,Water,Pal,Electrical,Resolved,Low,4
+SMC-10048,2024-01-21,Roads,Althan,Electrical,Resolved,Low,5
+SMC-10049,2024-06-15,Water,Adajan,Engineering,Resolved,Medium,2
+SMC-10050,2024-09-30,Drainage,Althan,Health,Resolved,Low,3
+SMC-10051,2025-01-22,Streetlights,Vesu,Health,Resolved,Low,3
+SMC-10052,2025-08-23,Water,Katargam,Engineering,In Progress,High,3
+SMC-10053,2024-11-11,Drainage,Althan,Engineering,Resolved,Medium,1
+SMC-10054,2024-01-14,Water,Pal,Health,Resolved,High,4
+SMC-10055,2024-08-29,Garbage,Piplod,Electrical,Resolved,Medium,2
+SMC-10056,2024-12-11,Garbage,Vesu,Water Works,Resolved,Low,1
+SMC-10057,2025-07-18,Drainage,Udhna,Water Works,Resolved,High,7
+SMC-10058,2024-12-05,Roads,Althan,Water Works,Pending,Low,4
+SMC-10059,2024-04-01,Water,Udhna,Electrical,Resolved,Medium,4
+SMC-10060,2025-01-01,Garbage,Katargam,Health,In Progress,Medium,6
+SMC-10061,2025-03-30,Roads,Pal,Engineering,In Progress,Medium,6
+SMC-10062,2025-03-03,Roads,Pal,Health,Resolved,Medium,2
+SMC-10063,2025-05-23,Roads,Althan,Electrical,In Progress,High,7
+SMC-10064,2024-02-04,Drainage,Vesu,Engineering,Pending,High,2
+SMC-10065,2024-07-24,Roads,Vesu,Electrical,Resolved,High,2
+SMC-10066,2024-03-21,Roads,Pal,Water Works,Resolved,Medium,1
+SMC-10067,2025-07-15,Roads,Vesu,Water Works,Resolved,High,5
+SMC-10068,2025-01-22,Roads,Pal,Electrical,Resolved,Low,2
+SMC-10069,2024-01-02,Water,Althan,Engineering,Pending,Medium,6
+SMC-10070,2025-01-24,Garbage,Adajan,Engineering,Resolved,Medium,5
+SMC-10071,2025-07-19,Drainage,Pal,Health,Pending,Medium,1
+SMC-10072,2024-04-15,Drainage,Udhna,Water Works,Resolved,Medium,5
+SMC-10073,2025-04-21,Drainage,Vesu,Health,Resolved,Low,3
+SMC-10074,2025-12-03,Drainage,Pal,Health,In Progress,High,7
+SMC-10075,2025-02-05,Water,Pal,Electrical,Resolved,Medium,5
+SMC-10076,2025-12-30,Streetlights,Althan,Electrical,Resolved,Low,2
+SMC-10077,2025-07-09,Roads,Vesu,Health,Resolved,High,1
+SMC-10078,2024-06-10,Garbage,Adajan,Water Works,Resolved,High,7
+SMC-10079,2024-07-20,Roads,Althan,Electrical,Resolved,Medium,2
+SMC-10080,2024-09-26,Garbage,Adajan,Health,Resolved,High,7
+SMC-10081,2024-09-27,Drainage,Piplod,Health,Resolved,Medium,6
+SMC-10082,2025-03-31,Streetlights,Althan,Health,In Progress,High,3
+SMC-10083,2025-04-06,Garbage,Vesu,Health,Resolved,Low,6
+SMC-10084,2025-12-27,Garbage,Varachha,Health,Resolved,Low,2
+SMC-10085,2024-09-08,Garbage,Vesu,Health,Resolved,Medium,2
+SMC-10086,2025-12-02,Water,Vesu,Electrical,In Progress,Medium,2
+SMC-10087,2024-10-22,Drainage,Adajan,Water Works,Resolved,Low,4
+SMC-10088,2025-12-25,Garbage,Adajan,Health,Resolved,High,3
+SMC-10089,2025-12-20,Streetlights,Vesu,Engineering,Resolved,Low,7
+SMC-10090,2024-12-03,Water,Vesu,Electrical,Resolved,Low,2
+SMC-10091,2024-02-22,Garbage,Vesu,Electrical,Pending,Low,2
+SMC-10092,2024-08-04,Drainage,Adajan,Health,Pending,Medium,7
+SMC-10093,2024-07-06,Water,Vesu,Electrical,Resolved,High,6
+SMC-10094,2025-01-14,Roads,Vesu,Health,Resolved,Medium,6
+SMC-10095,2025-05-07,Garbage,Piplod,Water Works,Resolved,Low,2
+SMC-10096,2024-02-10,Garbage,Katargam,Water Works,In Progress,High,1
+SMC-10097,2024-06-05,Garbage,Varachha,Electrical,In Progress,Low,4
+SMC-10098,2024-01-15,Water,Udhna,Electrical,Resolved,High,6
+SMC-10099,2024-03-05,Streetlights,Varachha,Engineering,Pending,High,1
+SMC-10100,2025-06-04,Garbage,Katargam,Electrical,Pending,High,4
+SMC-10101,2024-12-09,Garbage,Udhna,Engineering,Resolved,High,2
+SMC-10102,2024-05-08,Garbage,Althan,Water Works,Resolved,Medium,3
+SMC-10103,2025-10-09,Garbage,Vesu,Water Works,Resolved,High,5
+SMC-10104,2025-04-16,Water,Katargam,Health,Pending,Low,5
+SMC-10105,2024-03-03,Roads,Piplod,Water Works,In Progress,Medium,2
+SMC-10106,2024-05-18,Roads,Althan,Engineering,Pending,High,6
+SMC-10107,2025-05-13,Garbage,Vesu,Electrical,Pending,Medium,1
+SMC-10108,2025-08-15,Drainage,Adajan,Health,Resolved,Low,3
+SMC-10109,2025-01-26,Roads,Pal,Engineering,Pending,Low,7
+SMC-10110,2025-11-05,Water,Katargam,Electrical,Pending,High,4
+SMC-10111,2025-02-22,Garbage,Adajan,Health,Resolved,Low,2
+SMC-10112,2024-10-15,Water,Katargam,Water Works,Resolved,Low,3
+SMC-10113,2025-01-13,Drainage,Piplod,Engineering,Pending,High,3
+SMC-10114,2025-05-04,Garbage,Katargam,Electrical,Resolved,High,6
+SMC-10115,2024-08-18,Roads,Adajan,Health,Pending,Medium,4
+SMC-10116,2024-02-10,Water,Piplod,Health,Resolved,High,3
+SMC-10117,2024-01-28,Streetlights,Udhna,Water Works,Resolved,Low,6
+SMC-10118,2024-05-14,Roads,Varachha,Electrical,Pending,Medium,1
+SMC-10119,2024-07-19,Roads,Vesu,Water Works,Resolved,Low,6
+SMC-10120,2024-02-02,Streetlights,Katargam,Water Works,Resolved,Medium,1
+SMC-10121,2024-02-17,Drainage,Vesu,Electrical,Resolved,High,1
+SMC-10122,2025-05-17,Garbage,Pal,Electrical,Pending,High,7
+SMC-10123,2025-02-10,Streetlights,Adajan,Electrical,Resolved,Medium,7
+SMC-10124,2025-07-27,Garbage,Vesu,Engineering,In Progress,Low,3
+SMC-10125,2025-12-28,Drainage,Adajan,Electrical,Resolved,Low,6
+SMC-10126,2024-04-08,Garbage,Vesu,Health,In Progress,Medium,7
+SMC-10127,2025-11-14,Garbage,Varachha,Water Works,In Progress,High,1
+SMC-10128,2025-12-26,Roads,Varachha,Engineering,Resolved,High,7
+SMC-10129,2025-06-30,Water,Piplod,Electrical,Resolved,Medium,4
+SMC-10130,2025-09-04,Garbage,Varachha,Engineering,Resolved,High,3
+SMC-10131,2025-04-06,Garbage,Piplod,Electrical,Resolved,Medium,6
+SMC-10132,2025-10-04,Garbage,Varachha,Engineering,Resolved,Medium,6
+SMC-10133,2024-01-05,Roads,Varachha,Water Works,Resolved,Low,5
+SMC-10134,2024-08-05,Streetlights,Varachha,Water Works,Resolved,Medium,6
+SMC-10135,2025-05-17,Roads,Adajan,Health,Resolved,High,3
+SMC-10136,2025-02-01,Drainage,Katargam,Health,Resolved,Medium,4
+SMC-10137,2025-01-27,Water,Piplod,Electrical,Resolved,Medium,6
+SMC-10138,2024-07-25,Roads,Vesu,Water Works,In Progress,Medium,5
+SMC-10139,2024-01-15,Garbage,Varachha,Engineering,Resolved,Low,3
+SMC-10140,2025-07-07,Garbage,Adajan,Engineering,Resolved,Low,1
+SMC-10141,2025-04-05,Roads,Adajan,Engineering,Resolved,High,2
+SMC-10142,2025-11-21,Roads,Adajan,Health,Pending,High,2
+SMC-10143,2025-07-28,Roads,Piplod,Engineering,In Progress,Medium,1
+SMC-10144,2024-08-28,Water,Katargam,Health,Pending,Low,7
+SMC-10145,2025-07-17,Roads,Piplod,Health,In Progress,High,6
+SMC-10146,2024-04-05,Roads,Vesu,Electrical,Resolved,Medium,2
+SMC-10147,2025-04-29,Drainage,Katargam,Engineering,Pending,Medium,7
+SMC-10148,2025-02-10,Roads,Udhna,Engineering,Pending,High,2
+SMC-10149,2024-08-18,Water,Althan,Water Works,Resolved,Medium,1
+SMC-10150,2025-10-16,Drainage,Adajan,Electrical,In Progress,Low,6
+SMC-10151,2024-06-19,Garbage,Piplod,Water Works,Resolved,High,6
+SMC-10152,2025-06-24,Drainage,Udhna,Electrical,Resolved,Medium,7
+SMC-10153,2024-02-05,Roads,Pal,Engineering,Resolved,Medium,1
+SMC-10154,2025-06-08,Roads,Piplod,Health,Resolved,Low,7
+SMC-10155,2024-06-08,Roads,Varachha,Health,Resolved,Low,6
+SMC-10156,2025-11-29,Roads,Althan,Health,Resolved,Medium,6
+SMC-10157,2024-08-30,Water,Varachha,Health,Resolved,Low,3
+SMC-10158,2024-03-26,Garbage,Katargam,Health,Resolved,Medium,7
+SMC-10159,2025-07-31,Roads,Althan,Water Works,Pending,Medium,3
+SMC-10160,2025-11-12,Garbage,Piplod,Electrical,Resolved,Medium,1
+SMC-10161,2025-07-10,Water,Vesu,Engineering,Resolved,High,4
+SMC-10162,2025-07-27,Garbage,Udhna,Water Works,In Progress,Medium,2
+SMC-10163,2025-10-07,Streetlights,Vesu,Electrical,Pending,Medium,3
+SMC-10164,2024-01-28,Roads,Piplod,Health,Resolved,High,2
+SMC-10165,2025-09-11,Water,Katargam,Electrical,Pending,Low,5
+SMC-10166,2025-07-09,Streetlights,Varachha,Electrical,Pending,High,1
+SMC-10167,2024-12-05,Water,Althan,Health,Pending,High,4
+SMC-10168,2024-11-26,Water,Vesu,Health,Resolved,Medium,5
+SMC-10169,2025-10-01,Roads,Piplod,Health,Resolved,Low,5
+SMC-10170,2025-05-20,Drainage,Vesu,Engineering,Resolved,High,6
+SMC-10171,2024-12-13,Garbage,Piplod,Health,Resolved,Medium,5
+SMC-10172,2025-04-17,Garbage,Varachha,Engineering,Resolved,Low,1
+SMC-10173,2024-08-18,Roads,Althan,Health,Resolved,Medium,3
+SMC-10174,2024-07-08,Drainage,Udhna,Engineering,Resolved,Medium,1
+SMC-10175,2024-08-12,Roads,Varachha,Electrical,Resolved,Low,3
+SMC-10176,2025-01-19,Drainage,Vesu,Water Works,Resolved,High,5
+SMC-10177,2025-01-11,Streetlights,Udhna,Electrical,Pending,Medium,5
+SMC-10178,2024-10-09,Drainage,Piplod,Electrical,Resolved,Medium,4
+SMC-10179,2025-09-24,Water,Udhna,Health,Resolved,Medium,3
+SMC-10180,2025-09-19,Water,Piplod,Engineering,Pending,Medium,5
+SMC-10181,2024-09-15,Streetlights,Varachha,Water Works,Resolved,High,6
+SMC-10182,2024-12-24,Drainage,Vesu,Health,Pending,Medium,2
+SMC-10183,2025-12-10,Water,Katargam,Health,Pending,High,4
+SMC-10184,2025-03-31,Streetlights,Vesu,Health,Resolved,Low,1
+SMC-10185,2025-02-14,Streetlights,Piplod,Electrical,Pending,Medium,4
+SMC-10186,2025-10-10,Garbage,Adajan,Engineering,Resolved,Medium,2
+SMC-10187,2024-11-13,Roads,Althan,Engineering,Resolved,Low,3
+SMC-10188,2025-11-07,Roads,Pal,Water Works,Resolved,Medium,1
+SMC-10189,2024-08-12,Garbage,Katargam,Engineering,Resolved,High,1
+SMC-10190,2024-08-21,Drainage,Udhna,Engineering,In Progress,Low,3
+SMC-10191,2025-11-14,Water,Katargam,Health,Resolved,High,7
+SMC-10192,2025-10-25,Water,Althan,Health,Resolved,High,7
+SMC-10193,2025-01-08,Garbage,Udhna,Electrical,Resolved,Low,4
+SMC-10194,2025-11-02,Water,Althan,Health,Resolved,Medium,5
+SMC-10195,2025-08-30,Drainage,Udhna,Health,Resolved,Medium,7
+SMC-10196,2025-04-16,Drainage,Katargam,Health,Resolved,High,4
+SMC-10197,2024-08-20,Streetlights,Udhna,Health,Resolved,Medium,7
+SMC-10198,2025-11-22,Drainage,Udhna,Electrical,Resolved,Medium,2
+SMC-10199,2024-04-22,Roads,Adajan,Health,Resolved,Low,6
+SMC-10200,2025-05-11,Water,Vesu,Water Works,Resolved,High,5
+SMC-10201,2025-03-17,Roads,Vesu,Water Works,Resolved,Low,4
+SMC-10202,2025-07-17,Garbage,Pal,Water Works,Pending,Medium,6
+SMC-10203,2024-09-24,Water,Pal,Water Works,Resolved,Low,6
+SMC-10204,2025-05-24,Roads,Piplod,Health,Resolved,Low,7
+SMC-10205,2025-01-20,Water,Piplod,Water Works,Resolved,Medium,3
+SMC-10206,2025-01-21,Roads,Piplod,Health,Pending,Medium,2
+SMC-10207,2024-04-22,Water,Adajan,Electrical,Resolved,High,2
+SMC-10208,2025-09-04,Garbage,Pal,Water Works,Resolved,High,2
+SMC-10209,2025-09-16,Streetlights,Althan,Engineering,Pending,Low,5
+SMC-10210,2024-03-21,Water,Piplod,Water Works,Resolved,Low,1
+SMC-10211,2025-11-29,Garbage,Piplod,Water Works,Pending,Medium,5
+SMC-10212,2024-04-22,Drainage,Katargam,Health,Pending,High,4
+SMC-10213,2024-01-02,Streetlights,Varachha,Water Works,Resolved,Medium,6
+SMC-10214,2025-10-03,Roads,Althan,Engineering,Resolved,Medium,6
+SMC-10215,2024-08-07,Garbage,Piplod,Health,Resolved,Medium,1
+SMC-10216,2025-07-19,Roads,Piplod,Health,Resolved,Low,4
+SMC-10217,2024-08-12,Roads,Piplod,Electrical,In Progress,Low,1
+SMC-10218,2025-01-19,Water,Varachha,Electrical,Resolved,High,6
+SMC-10219,2025-02-06,Drainage,Varachha,Water Works,Resolved,Medium,7
+SMC-10220,2025-09-29,Roads,Adajan,Electrical,Pending,Medium,5
+SMC-10221,2024-05-09,Garbage,Althan,Electrical,Resolved,Medium,2
+SMC-10222,2024-02-22,Drainage,Adajan,Electrical,Resolved,High,6
+SMC-10223,2025-11-14,Roads,Udhna,Health,Resolved,High,3
+SMC-10224,2025-12-30,Garbage,Varachha,Health,Resolved,Low,2
+SMC-10225,2025-11-02,Streetlights,Katargam,Health,Pending,Medium,6
+SMC-10226,2025-12-10,Drainage,Pal,Electrical,Resolved,Medium,5
+SMC-10227,2025-02-19,Drainage,Katargam,Health,Resolved,Low,1
+SMC-10228,2024-09-03,Water,Pal,Electrical,Resolved,Low,7
+SMC-10229,2025-03-14,Roads,Varachha,Health,Resolved,High,7
+SMC-10230,2024-07-21,Water,Varachha,Health,Resolved,Medium,2
+SMC-10231,2024-07-02,Roads,Varachha,Engineering,Resolved,Medium,5
+SMC-10232,2024-05-02,Garbage,Adajan,Water Works,Resolved,Low,7
+SMC-10233,2025-02-04,Roads,Althan,Electrical,In Progress,Low,7
+SMC-10234,2024-10-20,Roads,Pal,Engineering,Resolved,Medium,4
+SMC-10235,2024-10-06,Water,Althan,Health,Resolved,Medium,3
+SMC-10236,2025-09-01,Garbage,Adajan,Electrical,Resolved,Low,2
+SMC-10237,2024-07-16,Garbage,Adajan,Health,Pending,High,1
+SMC-10238,2025-05-25,Garbage,Vesu,Water Works,Resolved,High,7
+SMC-10239,2024-05-23,Garbage,Katargam,Engineering,Resolved,Medium,4
+SMC-10240,2025-08-31,Water,Katargam,Water Works,In Progress,High,5
+SMC-10241,2024-07-19,Garbage,Udhna,Engineering,Resolved,High,7
+SMC-10242,2024-05-03,Drainage,Piplod,Health,Resolved,Low,3
+SMC-10243,2024-07-05,Roads,Adajan,Water Works,Resolved,Low,1
+SMC-10244,2024-11-21,Drainage,Pal,Water Works,Resolved,Medium,5
+SMC-10245,2025-04-08,Water,Vesu,Health,Pending,Medium,5
+SMC-10246,2024-12-14,Roads,Vesu,Water Works,Resolved,Medium,2
+SMC-10247,2025-10-21,Water,Piplod,Electrical,Resolved,Medium,7
+SMC-10248,2025-02-06,Roads,Althan,Engineering,Pending,High,2
+SMC-10249,2024-12-11,Roads,Piplod,Engineering,Resolved,Low,1
+SMC-10250,2025-05-25,Streetlights,Piplod,Engineering,Resolved,High,7
+SMC-10251,2024-05-26,Garbage,Piplod,Electrical,Resolved,Medium,6
+SMC-10252,2024-05-27,Garbage,Katargam,Engineering,Resolved,High,7
+SMC-10253,2025-12-11,Water,Adajan,Health,Resolved,Low,6
+SMC-10254,2025-05-03,Garbage,Udhna,Water Works,Resolved,Low,5
+SMC-10255,2025-10-01,Water,Adajan,Electrical,Resolved,Low,2
+SMC-10256,2025-07-04,Roads,Althan,Engineering,Resolved,Low,3
+SMC-10257,2024-12-03,Streetlights,Varachha,Health,Pending,Medium,7
+SMC-10258,2025-10-02,Water,Piplod,Water Works,Resolved,High,3
+SMC-10259,2025-04-17,Drainage,Adajan,Water Works,Resolved,Medium,7
+SMC-10260,2024-05-30,Streetlights,Althan,Electrical,Resolved,Medium,5
+SMC-10261,2025-02-18,Roads,Varachha,Electrical,Resolved,Medium,2
+SMC-10262,2024-10-24,Streetlights,Varachha,Electrical,Resolved,High,1
+SMC-10263,2025-09-02,Garbage,Piplod,Health,Resolved,High,1
+SMC-10264,2024-09-19,Roads,Udhna,Health,Resolved,Medium,1
+SMC-10265,2024-05-23,Garbage,Pal,Electrical,In Progress,Medium,7
+SMC-10266,2024-12-11,Roads,Katargam,Engineering,Resolved,Low,7
+SMC-10267,2025-09-15,Garbage,Adajan,Water Works,Pending,High,3
+SMC-10268,2025-07-25,Water,Varachha,Water Works,Resolved,Medium,2
+SMC-10269,2024-01-02,Water,Adajan,Health,Pending,High,7
+SMC-10270,2024-10-30,Streetlights,Pal,Water Works,Resolved,High,2
+SMC-10271,2024-09-10,Garbage,Katargam,Engineering,Pending,Medium,3
+SMC-10272,2025-10-13,Drainage,Pal,Water Works,Resolved,High,7
+SMC-10273,2025-03-28,Roads,Katargam,Health,Resolved,High,1
+SMC-10274,2024-02-06,Roads,Vesu,Health,Resolved,Medium,1
+SMC-10275,2024-06-08,Roads,Katargam,Engineering,Resolved,Medium,5
+SMC-10276,2024-01-09,Roads,Piplod,Engineering,Resolved,High,6
+SMC-10277,2024-08-20,Drainage,Udhna,Water Works,Resolved,High,4
+SMC-10278,2024-04-08,Drainage,Pal,Water Works,Resolved,High,6
+SMC-10279,2025-10-20,Roads,Varachha,Health,Resolved,High,7
+SMC-10280,2024-07-26,Garbage,Piplod,Engineering,Resolved,Medium,2
+SMC-10281,2024-05-10,Garbage,Vesu,Engineering,Resolved,Medium,7
+SMC-10282,2025-02-07,Garbage,Udhna,Engineering,In Progress,Medium,2
+SMC-10283,2024-05-31,Streetlights,Adajan,Water Works,Resolved,Medium,2
+SMC-10284,2024-02-23,Garbage,Piplod,Engineering,In Progress,Medium,6
+SMC-10285,2024-04-29,Garbage,Pal,Health,Resolved,Low,4
+SMC-10286,2025-11-03,Roads,Althan,Health,Pending,Low,5
+SMC-10287,2025-09-19,Water,Althan,Water Works,Pending,Low,6
+SMC-10288,2025-08-09,Streetlights,Varachha,Electrical,Resolved,Medium,4
+SMC-10289,2025-09-16,Water,Katargam,Water Works,Resolved,Medium,1
+SMC-10290,2025-02-23,Drainage,Varachha,Electrical,Resolved,Medium,1
+SMC-10291,2025-02-25,Roads,Althan,Engineering,Pending,High,2
+SMC-10292,2024-04-13,Garbage,Adajan,Water Works,Resolved,High,3
+SMC-10293,2024-09-10,Streetlights,Vesu,Health,Resolved,Medium,7
+SMC-10294,2024-08-14,Water,Vesu,Engineering,Resolved,Low,7
+SMC-10295,2024-04-21,Drainage,Pal,Health,In Progress,Medium,2
+SMC-10296,2025-05-24,Water,Vesu,Engineering,Pending,Low,3
+SMC-10297,2025-04-17,Water,Pal,Water Works,In Progress,Medium,4
+SMC-10298,2024-04-08,Drainage,Piplod,Electrical,Resolved,Medium,1
+SMC-10299,2024-06-01,Streetlights,Pal,Engineering,Resolved,High,7
+SMC-10300,2024-12-03,Streetlights,Piplod,Electrical,Resolved,High,6
+SMC-10301,2025-12-06,Drainage,Pal,Engineering,Resolved,Low,3
+SMC-10302,2024-06-11,Drainage,Althan,Health,Resolved,Medium,4
+SMC-10303,2025-12-20,Garbage,Althan,Health,Resolved,Medium,1
+SMC-10304,2025-11-11,Drainage,Katargam,Engineering,Resolved,Low,6
+SMC-10305,2024-06-09,Garbage,Piplod,Electrical,Resolved,High,3
+SMC-10306,2025-08-02,Drainage,Udhna,Water Works,In Progress,Low,2
+SMC-10307,2025-02-01,Streetlights,Piplod,Water Works,Resolved,Medium,2
+SMC-10308,2024-10-03,Drainage,Pal,Health,Pending,Medium,2
+SMC-10309,2025-05-18,Roads,Pal,Water Works,Resolved,Medium,7
+SMC-10310,2025-01-26,Roads,Udhna,Health,Resolved,High,4
+SMC-10311,2024-05-14,Garbage,Varachha,Water Works,Resolved,High,2
+SMC-10312,2024-07-13,Water,Pal,Engineering,Resolved,Medium,7
+SMC-10313,2025-02-04,Garbage,Katargam,Health,Resolved,Low,5
+SMC-10314,2025-10-01,Garbage,Vesu,Health,Resolved,Low,7
+SMC-10315,2024-02-02,Roads,Vesu,Engineering,Resolved,High,1
+SMC-10316,2025-11-18,Water,Adajan,Health,Resolved,Medium,7
+SMC-10317,2025-04-04,Water,Adajan,Water Works,Resolved,High,4
+SMC-10318,2025-04-14,Garbage,Vesu,Water Works,In Progress,High,6
+SMC-10319,2025-01-09,Roads,Vesu,Health,Pending,Medium,7
+SMC-10320,2024-01-22,Roads,Althan,Water Works,Pending,Medium,2
+SMC-10321,2025-10-31,Drainage,Katargam,Electrical,Resolved,High,1
+SMC-10322,2024-02-07,Drainage,Udhna,Health,Pending,High,3
+SMC-10323,2024-08-17,Roads,Adajan,Engineering,Pending,Low,2
+SMC-10324,2024-12-30,Drainage,Althan,Electrical,Resolved,High,1
+SMC-10325,2025-07-16,Roads,Althan,Health,In Progress,Medium,5
+SMC-10326,2025-03-13,Streetlights,Udhna,Engineering,Resolved,Medium,3
+SMC-10327,2024-10-09,Roads,Althan,Water Works,In Progress,High,5
+SMC-10328,2024-01-27,Roads,Piplod,Engineering,In Progress,High,6
+SMC-10329,2024-08-13,Roads,Katargam,Electrical,Resolved,Medium,1
+SMC-10330,2024-10-03,Drainage,Vesu,Water Works,Resolved,Low,5
+SMC-10331,2025-08-31,Water,Pal,Health,In Progress,Medium,6
+SMC-10332,2024-10-10,Roads,Udhna,Water Works,Resolved,Medium,1
+SMC-10333,2025-04-25,Drainage,Vesu,Health,Resolved,Low,1
+SMC-10334,2025-03-28,Water,Vesu,Health,In Progress,Low,5
+SMC-10335,2025-10-20,Roads,Varachha,Engineering,Resolved,Medium,1
+SMC-10336,2025-05-30,Roads,Piplod,Engineering,Resolved,Medium,2
+SMC-10337,2025-06-30,Water,Udhna,Engineering,Resolved,Medium,1
+SMC-10338,2024-07-10,Roads,Althan,Electrical,Resolved,Medium,4
+SMC-10339,2024-02-18,Roads,Pal,Electrical,Resolved,Medium,6
+SMC-10340,2025-05-26,Streetlights,Udhna,Engineering,Resolved,Medium,1
+SMC-10341,2024-01-17,Garbage,Althan,Electrical,Resolved,High,4
+SMC-10342,2024-06-20,Garbage,Vesu,Water Works,Resolved,Medium,1
+SMC-10343,2024-08-07,Roads,Pal,Water Works,Pending,Medium,1
+SMC-10344,2024-06-06,Streetlights,Althan,Electrical,Resolved,High,5
+SMC-10345,2025-04-21,Garbage,Katargam,Electrical,Resolved,High,2
+SMC-10346,2024-02-15,Garbage,Althan,Water Works,Resolved,Medium,6
+SMC-10347,2025-01-07,Garbage,Varachha,Health,Resolved,Medium,2
+SMC-10348,2025-06-01,Garbage,Piplod,Water Works,Resolved,Medium,3
+SMC-10349,2024-04-08,Garbage,Vesu,Water Works,Resolved,Medium,5
+SMC-10350,2024-02-06,Roads,Althan,Electrical,In Progress,Medium,5
+SMC-10351,2024-10-06,Drainage,Piplod,Water Works,Resolved,High,2
+SMC-10352,2024-12-14,Garbage,Adajan,Electrical,Resolved,Medium,7
+SMC-10353,2025-05-11,Roads,Adajan,Electrical,Resolved,Low,5
+SMC-10354,2024-10-28,Garbage,Piplod,Engineering,Resolved,Low,2
+SMC-10355,2024-06-29,Roads,Piplod,Water Works,Resolved,Medium,5
+SMC-10356,2025-08-29,Roads,Varachha,Health,Resolved,Medium,1
+SMC-10357,2024-04-08,Water,Katargam,Engineering,Resolved,High,2
+SMC-10358,2025-11-30,Garbage,Vesu,Electrical,Resolved,Medium,2
+SMC-10359,2024-04-25,Roads,Udhna,Electrical,Resolved,High,4
+SMC-10360,2024-07-09,Garbage,Varachha,Health,Resolved,Low,5
+SMC-10361,2024-09-09,Water,Katargam,Electrical,Resolved,High,5
+SMC-10362,2024-06-09,Drainage,Piplod,Water Works,Resolved,High,2
+SMC-10363,2024-09-12,Drainage,Udhna,Engineering,Resolved,Low,1
+SMC-10364,2024-11-18,Garbage,Piplod,Electrical,Resolved,Low,1
+SMC-10365,2024-05-07,Streetlights,Piplod,Electrical,Resolved,Low,6
+SMC-10366,2024-01-18,Garbage,Adajan,Health,Resolved,High,1
+SMC-10367,2025-07-19,Garbage,Adajan,Water Works,Resolved,High,5
+SMC-10368,2025-07-23,Roads,Udhna,Electrical,Resolved,Medium,7
+SMC-10369,2024-11-18,Garbage,Varachha,Health,Resolved,High,4
+SMC-10370,2025-11-16,Streetlights,Adajan,Electrical,Resolved,High,2
+SMC-10371,2025-09-17,Water,Vesu,Health,Resolved,Medium,3
+SMC-10372,2024-10-14,Garbage,Piplod,Health,In Progress,Low,4
+SMC-10373,2025-10-24,Drainage,Pal,Water Works,Resolved,Medium,7
+SMC-10374,2025-09-30,Streetlights,Althan,Electrical,Pending,Medium,3
+SMC-10375,2024-06-03,Streetlights,Udhna,Water Works,Resolved,Medium,4
+SMC-10376,2025-05-04,Drainage,Udhna,Health,Resolved,Medium,1
+SMC-10377,2025-01-20,Streetlights,Adajan,Engineering,Resolved,Medium,5
+SMC-10378,2024-04-13,Streetlights,Varachha,Electrical,Resolved,High,7
+SMC-10379,2025-01-27,Water,Piplod,Engineering,Resolved,High,3
+SMC-10380,2024-09-02,Garbage,Vesu,Electrical,In Progress,Low,7
+SMC-10381,2024-06-24,Roads,Varachha,Water Works,Resolved,High,4
+SMC-10382,2024-02-08,Water,Katargam,Water Works,In Progress,Low,5
+SMC-10383,2025-04-21,Garbage,Katargam,Water Works,Resolved,High,7
+SMC-10384,2025-11-12,Water,Pal,Water Works,Pending,Medium,3
+SMC-10385,2025-06-21,Garbage,Adajan,Water Works,Resolved,Medium,2
+SMC-10386,2025-02-11,Garbage,Adajan,Engineering,Pending,High,4
+SMC-10387,2025-06-08,Roads,Adajan,Water Works,Resolved,High,2
+SMC-10388,2025-05-20,Garbage,Pal,Health,Resolved,Medium,1
+SMC-10389,2024-02-05,Streetlights,Katargam,Health,Resolved,Low,2
+SMC-10390,2025-11-15,Water,Varachha,Engineering,Pending,Low,2
+SMC-10391,2024-01-20,Water,Pal,Electrical,Resolved,Medium,6
+SMC-10392,2024-11-16,Drainage,Pal,Health,Pending,Low,4
+SMC-10393,2025-05-26,Garbage,Varachha,Electrical,Resolved,Medium,1
+SMC-10394,2025-02-03,Roads,Adajan,Engineering,Pending,Low,2
+SMC-10395,2025-10-15,Drainage,Vesu,Electrical,Pending,Medium,5
+SMC-10396,2025-04-15,Roads,Varachha,Electrical,Pending,Medium,3
+SMC-10397,2024-05-22,Garbage,Katargam,Electrical,Resolved,Low,2
+SMC-10398,2024-04-01,Roads,Udhna,Electrical,Resolved,Medium,1
+SMC-10399,2024-12-19,Roads,Piplod,Engineering,In Progress,Low,2
+SMC-10400,2025-12-27,Streetlights,Udhna,Health,Resolved,Medium,3
+SMC-10401,2024-02-20,Streetlights,Althan,Water Works,Resolved,High,1
+SMC-10402,2025-10-26,Roads,Althan,Electrical,Resolved,High,4
+SMC-10403,2025-11-28,Drainage,Pal,Health,Resolved,Medium,1
+SMC-10404,2025-07-28,Water,Piplod,Health,Resolved,Medium,4
+SMC-10405,2024-07-08,Garbage,Udhna,Engineering,Resolved,Low,1
+SMC-10406,2024-05-04,Streetlights,Vesu,Health,Pending,High,7
+SMC-10407,2024-05-29,Water,Adajan,Engineering,Resolved,Low,3
+SMC-10408,2024-11-09,Roads,Katargam,Electrical,In Progress,Low,3
+SMC-10409,2025-07-23,Roads,Althan,Electrical,Resolved,High,1
+SMC-10410,2024-12-07,Garbage,Vesu,Water Works,Resolved,Low,7
+SMC-10411,2024-10-31,Roads,Katargam,Water Works,Resolved,Low,2
+SMC-10412,2025-11-22,Garbage,Katargam,Water Works,Resolved,Low,3
+SMC-10413,2025-11-12,Water,Adajan,Health,In Progress,Low,4
+SMC-10414,2024-02-23,Garbage,Piplod,Electrical,Resolved,Low,4
+SMC-10415,2025-03-19,Roads,Pal,Engineering,Resolved,Medium,5
+SMC-10416,2025-09-04,Streetlights,Udhna,Water Works,Resolved,Medium,6
+SMC-10417,2024-09-20,Water,Adajan,Engineering,Resolved,Low,7
+SMC-10418,2024-02-22,Garbage,Vesu,Engineering,Resolved,Medium,6
+SMC-10419,2025-07-25,Garbage,Pal,Water Works,Resolved,Medium,6
+SMC-10420,2025-09-11,Garbage,Vesu,Electrical,Resolved,Medium,4
+SMC-10421,2024-01-05,Drainage,Pal,Water Works,Pending,Low,5
+SMC-10422,2024-04-12,Garbage,Piplod,Engineering,Resolved,High,6
+SMC-10423,2024-07-14,Roads,Althan,Water Works,Resolved,Low,6
+SMC-10424,2024-12-15,Streetlights,Vesu,Engineering,Resolved,Medium,1
+SMC-10425,2024-02-16,Garbage,Adajan,Engineering,Pending,High,1
+SMC-10426,2025-10-17,Streetlights,Pal,Water Works,Resolved,Medium,1
+SMC-10427,2024-09-25,Streetlights,Pal,Health,Resolved,High,2
+SMC-10428,2025-01-04,Garbage,Katargam,Water Works,Resolved,Medium,6
+SMC-10429,2025-09-27,Streetlights,Katargam,Health,In Progress,Low,2
+SMC-10430,2024-04-15,Roads,Varachha,Engineering,Resolved,Low,5
+SMC-10431,2025-10-31,Streetlights,Vesu,Engineering,Pending,High,7
+SMC-10432,2025-10-20,Drainage,Katargam,Health,Resolved,High,4
+SMC-10433,2025-10-18,Drainage,Varachha,Engineering,Resolved,Low,6
+SMC-10434,2024-04-29,Drainage,Althan,Health,Pending,Low,4
+SMC-10435,2025-08-26,Water,Althan,Health,Resolved,Medium,7
+SMC-10436,2024-02-27,Water,Katargam,Engineering,Pending,Medium,1
+SMC-10437,2024-12-11,Roads,Vesu,Electrical,In Progress,Medium,6
+SMC-10438,2025-04-18,Water,Pal,Health,Pending,Low,3
+SMC-10439,2024-04-26,Garbage,Udhna,Water Works,Resolved,Medium,2
+SMC-10440,2024-05-06,Garbage,Piplod,Water Works,Pending,Medium,2
+SMC-10441,2025-01-27,Garbage,Vesu,Engineering,Resolved,Medium,6
+SMC-10442,2025-10-02,Roads,Piplod,Electrical,Pending,Low,7
+SMC-10443,2024-02-27,Garbage,Adajan,Engineering,Resolved,High,1
+SMC-10444,2025-09-25,Streetlights,Althan,Electrical,Pending,Medium,2
+SMC-10445,2025-05-27,Garbage,Katargam,Health,Resolved,Medium,1
+SMC-10446,2024-04-05,Drainage,Katargam,Health,Resolved,High,5
+SMC-10447,2025-09-29,Garbage,Piplod,Health,Resolved,High,4
+SMC-10448,2024-04-27,Streetlights,Pal,Health,Pending,Low,7
+SMC-10449,2025-07-13,Streetlights,Piplod,Water Works,Resolved,Low,3
+SMC-10450,2025-08-23,Roads,Adajan,Water Works,Resolved,Low,4
+SMC-10451,2025-05-02,Water,Pal,Engineering,Pending,Low,4
+SMC-10452,2024-08-24,Garbage,Adajan,Electrical,Resolved,Medium,5
+SMC-10453,2024-09-28,Water,Udhna,Health,Resolved,Low,2
+SMC-10454,2024-07-07,Garbage,Althan,Health,Resolved,Medium,3
+SMC-10455,2025-12-04,Streetlights,Katargam,Electrical,Resolved,Medium,2
+SMC-10456,2025-03-22,Garbage,Katargam,Electrical,Resolved,Low,6
+SMC-10457,2025-08-03,Drainage,Udhna,Engineering,Resolved,High,4
+SMC-10458,2024-09-03,Water,Varachha,Electrical,Resolved,Medium,6
+SMC-10459,2024-03-16,Garbage,Althan,Health,Resolved,Medium,1
+SMC-10460,2024-06-02,Garbage,Pal,Health,Resolved,High,4
+SMC-10461,2025-10-17,Garbage,Udhna,Health,Resolved,High,2
+SMC-10462,2025-03-10,Roads,Pal,Health,Resolved,Low,4
+SMC-10463,2024-03-26,Drainage,Piplod,Health,In Progress,Low,1
+SMC-10464,2025-11-27,Garbage,Vesu,Engineering,Resolved,Medium,5
+SMC-10465,2024-10-11,Roads,Katargam,Health,Resolved,High,6
+SMC-10466,2024-08-07,Garbage,Pal,Engineering,Pending,High,6
+SMC-10467,2024-03-09,Water,Adajan,Health,In Progress,Low,2
+SMC-10468,2024-02-16,Garbage,Pal,Water Works,Pending,Medium,4
+SMC-10469,2024-04-03,Garbage,Vesu,Water Works,Resolved,Medium,2
+SMC-10470,2025-03-28,Garbage,Althan,Water Works,Pending,Medium,5
+SMC-10471,2024-07-22,Roads,Katargam,Water Works,Resolved,Medium,4
+SMC-10472,2024-08-05,Water,Piplod,Engineering,Pending,Medium,4
+SMC-10473,2025-04-18,Roads,Udhna,Engineering,Resolved,Low,2
+SMC-10474,2025-03-07,Garbage,Piplod,Electrical,In Progress,Medium,2
+SMC-10475,2024-12-06,Water,Vesu,Health,Resolved,Medium,1
+SMC-10476,2025-07-04,Water,Katargam,Water Works,Resolved,Medium,7
+SMC-10477,2025-09-03,Garbage,Pal,Engineering,Resolved,Low,7
+SMC-10478,2024-10-15,Water,Althan,Health,Pending,Medium,5
+SMC-10479,2024-09-10,Streetlights,Varachha,Health,Resolved,High,7
+SMC-10480,2024-12-22,Garbage,Althan,Engineering,Pending,Medium,1
+SMC-10481,2024-01-23,Water,Varachha,Water Works,Pending,Medium,6
+SMC-10482,2025-06-05,Drainage,Adajan,Electrical,Resolved,Low,4
+SMC-10483,2024-04-09,Roads,Althan,Health,Pending,Medium,2
+SMC-10484,2024-06-28,Garbage,Katargam,Electrical,Pending,Low,4
+SMC-10485,2024-08-10,Garbage,Varachha,Water Works,Resolved,High,4
+SMC-10486,2025-10-20,Water,Udhna,Water Works,Resolved,Low,3
+SMC-10487,2025-03-17,Streetlights,Katargam,Electrical,Resolved,Medium,6
+SMC-10488,2025-08-30,Drainage,Udhna,Water Works,Resolved,Low,3
+SMC-10489,2024-11-20,Roads,Althan,Health,Resolved,Medium,7
+SMC-10490,2025-05-30,Drainage,Udhna,Electrical,In Progress,Medium,4
+SMC-10491,2024-01-16,Drainage,Varachha,Water Works,Resolved,Low,2
+SMC-10492,2024-12-01,Roads,Katargam,Electrical,Pending,High,4
+SMC-10493,2024-09-14,Garbage,Pal,Health,Resolved,High,6
+SMC-10494,2025-05-11,Water,Vesu,Water Works,Resolved,Medium,3
+SMC-10495,2024-06-08,Roads,Varachha,Health,Pending,Medium,2
+SMC-10496,2025-04-19,Water,Varachha,Water Works,Pending,Medium,4
+SMC-10497,2025-10-25,Garbage,Pal,Engineering,Resolved,Medium,5
+SMC-10498,2025-11-20,Garbage,Katargam,Water Works,Resolved,Medium,6
+SMC-10499,2025-11-05,Garbage,Katargam,Electrical,Resolved,Low,6
+SMC-10500,2025-01-14,Roads,Piplod,Water Works,Resolved,Medium,5
+SMC-10501,2025-06-28,Streetlights,Althan,Health,Resolved,Low,4
+SMC-10502,2025-11-21,Garbage,Udhna,Health,Resolved,Low,6
+SMC-10503,2025-03-02,Water,Althan,Water Works,Resolved,Medium,2
+SMC-10504,2025-09-04,Roads,Pal,Electrical,Resolved,High,4
+SMC-10505,2024-09-24,Water,Althan,Engineering,Resolved,High,4
+SMC-10506,2025-07-30,Garbage,Pal,Electrical,Resolved,Medium,3
+SMC-10507,2025-02-20,Water,Katargam,Engineering,Resolved,Low,6
+SMC-10508,2024-06-16,Water,Udhna,Health,Pending,Medium,6
+SMC-10509,2024-02-12,Garbage,Althan,Electrical,Pending,Medium,5
+SMC-10510,2025-07-09,Garbage,Varachha,Engineering,Resolved,Medium,3
+SMC-10511,2024-10-11,Water,Adajan,Water Works,Pending,Medium,7
+SMC-10512,2025-01-31,Streetlights,Piplod,Health,Resolved,Medium,3
+SMC-10513,2024-01-12,Garbage,Vesu,Water Works,Resolved,High,6
+SMC-10514,2025-08-29,Water,Varachha,Health,Resolved,Low,4
+SMC-10515,2024-10-28,Streetlights,Katargam,Electrical,Resolved,Medium,3
+SMC-10516,2024-09-09,Water,Vesu,Electrical,Pending,High,5
+SMC-10517,2025-05-13,Streetlights,Adajan,Health,Pending,Low,3
+SMC-10518,2024-02-04,Water,Adajan,Health,Resolved,High,5
+SMC-10519,2025-12-27,Roads,Udhna,Health,Resolved,Low,7
+SMC-10520,2024-03-30,Roads,Vesu,Electrical,Resolved,Low,3
+SMC-10521,2025-08-27,Roads,Udhna,Engineering,Resolved,Low,5
+SMC-10522,2025-08-24,Water,Varachha,Water Works,Resolved,Low,3
+SMC-10523,2025-02-21,Water,Pal,Water Works,Resolved,Medium,7
+SMC-10524,2024-04-24,Garbage,Pal,Electrical,Resolved,Low,3
+SMC-10525,2025-09-08,Water,Pal,Water Works,Resolved,Medium,2
+SMC-10526,2024-07-14,Drainage,Vesu,Health,Resolved,Low,5
+SMC-10527,2025-05-15,Drainage,Pal,Engineering,Resolved,Low,7
+SMC-10528,2025-09-17,Roads,Varachha,Water Works,Pending,Low,5
+SMC-10529,2025-05-07,Drainage,Udhna,Engineering,Resolved,Low,5
+SMC-10530,2024-03-15,Garbage,Vesu,Health,In Progress,Medium,1
+SMC-10531,2025-02-16,Garbage,Udhna,Water Works,Resolved,Low,7
+SMC-10532,2025-01-10,Garbage,Vesu,Electrical,Pending,Medium,3
+SMC-10533,2025-02-23,Garbage,Udhna,Engineering,Pending,Low,5
+SMC-10534,2025-12-29,Roads,Adajan,Health,Resolved,Medium,6
+SMC-10535,2024-10-03,Roads,Udhna,Engineering,Resolved,Medium,1
+SMC-10536,2025-11-06,Garbage,Pal,Water Works,Pending,Medium,2
+SMC-10537,2025-01-28,Water,Adajan,Water Works,Resolved,Medium,5
+SMC-10538,2025-04-01,Garbage,Udhna,Electrical,Resolved,Low,5
+SMC-10539,2024-07-10,Streetlights,Vesu,Health,Resolved,Medium,1
+SMC-10540,2025-11-19,Streetlights,Vesu,Health,Resolved,Medium,3
+SMC-10541,2024-04-08,Garbage,Piplod,Electrical,Resolved,Medium,6
+SMC-10542,2025-07-01,Roads,Vesu,Electrical,In Progress,Low,2
+SMC-10543,2024-04-05,Garbage,Katargam,Health,Resolved,Medium,5
+SMC-10544,2025-10-25,Drainage,Varachha,Engineering,Resolved,High,3
+SMC-10545,2025-10-24,Drainage,Vesu,Engineering,In Progress,High,7
+SMC-10546,2024-07-08,Garbage,Adajan,Electrical,Resolved,High,6
+SMC-10547,2024-02-06,Drainage,Piplod,Engineering,In Progress,Medium,7
+SMC-10548,2025-01-03,Garbage,Vesu,Health,Resolved,High,6
+SMC-10549,2025-11-25,Garbage,Katargam,Water Works,Resolved,High,2
+SMC-10550,2025-06-08,Drainage,Pal,Water Works,Pending,Low,4
+SMC-10551,2024-10-05,Roads,Adajan,Engineering,Resolved,Low,6
+SMC-10552,2024-08-04,Drainage,Katargam,Electrical,Pending,Medium,4
+SMC-10553,2024-09-29,Roads,Pal,Electrical,In Progress,Low,7
+SMC-10554,2024-03-02,Streetlights,Althan,Electrical,Pending,High,6
+SMC-10555,2025-08-18,Garbage,Althan,Electrical,Resolved,Medium,2
+SMC-10556,2025-12-29,Roads,Adajan,Electrical,Pending,Medium,1
+SMC-10557,2024-12-07,Drainage,Udhna,Engineering,Resolved,Medium,2
+SMC-10558,2025-01-31,Roads,Varachha,Water Works,Resolved,Medium,2
+SMC-10559,2025-11-29,Streetlights,Piplod,Water Works,Pending,Medium,1
+SMC-10560,2024-01-19,Water,Varachha,Engineering,Resolved,Medium,1
+SMC-10561,2024-06-25,Drainage,Katargam,Electrical,Resolved,Low,3
+SMC-10562,2025-09-03,Water,Pal,Engineering,Pending,High,6
+SMC-10563,2025-01-30,Streetlights,Varachha,Water Works,Pending,High,7
+SMC-10564,2025-03-20,Streetlights,Pal,Health,Resolved,High,3
+SMC-10565,2024-08-20,Water,Pal,Engineering,Pending,Medium,1
+SMC-10566,2024-03-16,Water,Katargam,Electrical,Resolved,Medium,4
+SMC-10567,2024-09-21,Garbage,Katargam,Water Works,Pending,High,7
+SMC-10568,2025-03-30,Garbage,Katargam,Water Works,Resolved,Low,4
+SMC-10569,2025-12-18,Drainage,Varachha,Water Works,Resolved,Medium,2
+SMC-10570,2025-01-18,Garbage,Althan,Water Works,Resolved,High,5
+SMC-10571,2025-07-17,Roads,Katargam,Electrical,Resolved,Medium,2
+SMC-10572,2025-05-20,Garbage,Piplod,Health,Resolved,High,2
+SMC-10573,2025-01-01,Roads,Varachha,Water Works,Pending,Medium,5
+SMC-10574,2024-05-23,Water,Katargam,Engineering,Resolved,Medium,6
+SMC-10575,2024-03-09,Streetlights,Vesu,Health,Resolved,High,1
+SMC-10576,2024-04-08,Garbage,Pal,Water Works,Resolved,High,4
+SMC-10577,2025-01-30,Roads,Piplod,Health,Resolved,Medium,2
+SMC-10578,2024-01-25,Streetlights,Katargam,Engineering,Resolved,High,5
+SMC-10579,2025-04-13,Garbage,Adajan,Water Works,Resolved,High,3
+SMC-10580,2025-04-28,Water,Pal,Engineering,Resolved,Medium,2
+SMC-10581,2025-07-18,Roads,Pal,Electrical,Resolved,Medium,4
+SMC-10582,2024-05-30,Roads,Katargam,Water Works,Resolved,Medium,1
+SMC-10583,2024-05-23,Streetlights,Althan,Water Works,Resolved,Medium,2
+SMC-10584,2025-07-22,Garbage,Udhna,Water Works,Resolved,Medium,2
+SMC-10585,2024-02-08,Drainage,Althan,Water Works,Pending,High,6
+SMC-10586,2024-04-18,Water,Katargam,Electrical,Pending,High,5
+SMC-10587,2025-11-23,Garbage,Pal,Water Works,Resolved,Low,3
+SMC-10588,2024-02-11,Drainage,Piplod,Health,In Progress,Medium,3
+SMC-10589,2024-07-04,Streetlights,Adajan,Water Works,Resolved,Low,7
+SMC-10590,2025-02-01,Garbage,Piplod,Electrical,Resolved,Medium,1
+SMC-10591,2024-08-10,Streetlights,Piplod,Water Works,In Progress,Medium,7
+SMC-10592,2025-09-25,Drainage,Pal,Health,Resolved,Medium,4
+SMC-10593,2024-05-12,Drainage,Althan,Electrical,In Progress,Medium,1
+SMC-10594,2024-06-11,Drainage,Adajan,Electrical,Resolved,Medium,2
+SMC-10595,2024-08-02,Garbage,Varachha,Health,Resolved,Medium,2
+SMC-10596,2024-08-22,Streetlights,Vesu,Health,Resolved,High,3
+SMC-10597,2025-10-19,Streetlights,Pal,Health,Pending,Medium,4
+SMC-10598,2025-08-10,Drainage,Katargam,Health,Resolved,Low,5
+SMC-10599,2024-01-09,Water,Varachha,Health,Resolved,Low,4
+SMC-10600,2024-03-14,Drainage,Vesu,Electrical,Resolved,Medium,2
+SMC-10601,2025-05-06,Roads,Katargam,Electrical,Resolved,Medium,5
+SMC-10602,2024-09-09,Drainage,Piplod,Water Works,Resolved,High,4
+SMC-10603,2024-08-17,Drainage,Udhna,Water Works,Resolved,Medium,4
+SMC-10604,2025-06-02,Drainage,Katargam,Engineering,In Progress,Medium,5
+SMC-10605,2024-06-22,Water,Adajan,Water Works,Resolved,Low,2
+SMC-10606,2025-10-14,Roads,Adajan,Water Works,Pending,Medium,4
+SMC-10607,2024-06-16,Garbage,Udhna,Health,Pending,Medium,5
+SMC-10608,2024-06-18,Garbage,Varachha,Health,Resolved,Medium,6
+SMC-10609,2025-01-27,Roads,Vesu,Water Works,Resolved,Low,6
+SMC-10610,2025-09-25,Water,Katargam,Engineering,Resolved,Medium,2
+SMC-10611,2024-07-12,Drainage,Adajan,Health,Resolved,Medium,5
+SMC-10612,2025-05-31,Drainage,Varachha,Water Works,Resolved,Low,6
+SMC-10613,2024-01-29,Roads,Udhna,Water Works,Resolved,High,5
+SMC-10614,2024-06-13,Drainage,Althan,Electrical,Resolved,Low,4
+SMC-10615,2025-02-25,Roads,Pal,Engineering,Resolved,High,2
+SMC-10616,2024-12-04,Roads,Althan,Electrical,Resolved,Low,6
+SMC-10617,2025-10-09,Water,Althan,Engineering,Resolved,Medium,7
+SMC-10618,2025-05-10,Water,Adajan,Health,Resolved,Medium,4
+SMC-10619,2024-12-30,Roads,Piplod,Engineering,Pending,Low,7
+SMC-10620,2024-12-07,Garbage,Piplod,Water Works,Resolved,High,7
+SMC-10621,2025-05-14,Garbage,Udhna,Water Works,Resolved,High,1
+SMC-10622,2025-10-18,Garbage,Katargam,Engineering,Resolved,Medium,1
+SMC-10623,2025-05-25,Drainage,Piplod,Engineering,Resolved,Medium,2
+SMC-10624,2024-11-22,Roads,Althan,Engineering,Resolved,Medium,6
+SMC-10625,2024-08-04,Drainage,Piplod,Electrical,Resolved,High,6
+SMC-10626,2024-10-27,Roads,Althan,Engineering,Resolved,High,6
+SMC-10627,2024-05-11,Garbage,Vesu,Health,Resolved,High,5
+SMC-10628,2024-03-10,Roads,Adajan,Electrical,Resolved,High,4
+SMC-10629,2024-09-08,Garbage,Adajan,Electrical,Resolved,Medium,6
+SMC-10630,2025-02-18,Roads,Katargam,Engineering,Resolved,Low,4
+SMC-10631,2025-03-20,Garbage,Piplod,Health,Pending,Low,2
+SMC-10632,2024-06-30,Water,Piplod,Electrical,Pending,Low,7
+SMC-10633,2024-06-15,Garbage,Pal,Water Works,Resolved,High,6
+SMC-10634,2024-03-31,Streetlights,Varachha,Electrical,Pending,Medium,2
+SMC-10635,2025-12-14,Roads,Vesu,Engineering,Resolved,High,6
+SMC-10636,2025-06-14,Water,Adajan,Health,Resolved,Medium,1
+SMC-10637,2024-02-08,Drainage,Vesu,Engineering,Resolved,Medium,3
+SMC-10638,2024-05-05,Water,Adajan,Water Works,Resolved,High,2
+SMC-10639,2025-03-26,Water,Vesu,Water Works,Resolved,High,6
+SMC-10640,2024-06-21,Roads,Udhna,Water Works,Resolved,Low,3
+SMC-10641,2025-10-14,Drainage,Althan,Engineering,Resolved,Medium,2
+SMC-10642,2024-08-07,Roads,Adajan,Electrical,Pending,Medium,5
+SMC-10643,2025-09-29,Drainage,Vesu,Engineering,Pending,High,6
+SMC-10644,2024-02-27,Garbage,Piplod,Health,Resolved,High,5
+SMC-10645,2025-10-21,Roads,Varachha,Electrical,Pending,Low,1
+SMC-10646,2025-04-20,Drainage,Udhna,Water Works,Resolved,High,6
+SMC-10647,2025-03-31,Drainage,Udhna,Engineering,Resolved,Medium,7
+SMC-10648,2024-12-26,Water,Varachha,Water Works,Resolved,High,1
+SMC-10649,2024-01-01,Drainage,Vesu,Water Works,Resolved,Medium,3
+SMC-10650,2025-01-21,Streetlights,Piplod,Health,Resolved,High,2
+SMC-10651,2024-12-13,Garbage,Katargam,Electrical,In Progress,Low,4
+SMC-10652,2024-07-08,Roads,Varachha,Health,Resolved,Low,1
+SMC-10653,2025-05-19,Roads,Vesu,Health,Resolved,Low,4
+SMC-10654,2024-07-09,Roads,Varachha,Health,Resolved,Medium,4
+SMC-10655,2025-05-22,Water,Varachha,Water Works,Resolved,Low,2
+SMC-10656,2025-01-03,Garbage,Adajan,Health,Pending,Medium,3
+SMC-10657,2025-02-12,Water,Vesu,Health,Resolved,Medium,2
+SMC-10658,2024-04-26,Roads,Katargam,Electrical,Resolved,Medium,6
+SMC-10659,2024-05-13,Drainage,Althan,Electrical,Pending,High,1
+SMC-10660,2024-02-27,Drainage,Adajan,Health,Resolved,High,4
+SMC-10661,2025-07-09,Roads,Varachha,Electrical,Resolved,Low,2
+SMC-10662,2025-11-15,Roads,Althan,Electrical,Resolved,High,2
+SMC-10663,2025-11-02,Roads,Pal,Health,Pending,Medium,2
+SMC-10664,2024-06-21,Garbage,Althan,Water Works,Resolved,Medium,1
+SMC-10665,2024-05-28,Roads,Varachha,Health,Pending,Low,3
+SMC-10666,2024-03-20,Garbage,Varachha,Electrical,Pending,Low,7
+SMC-10667,2024-07-31,Roads,Piplod,Water Works,Resolved,Low,2
+SMC-10668,2024-07-21,Drainage,Vesu,Engineering,In Progress,Medium,1
+SMC-10669,2024-08-16,Drainage,Vesu,Water Works,Pending,High,4
+SMC-10670,2025-11-06,Drainage,Adajan,Electrical,Pending,Medium,6
+SMC-10671,2024-08-14,Garbage,Katargam,Water Works,Pending,High,7
+SMC-10672,2025-10-20,Drainage,Adajan,Health,Resolved,High,5
+SMC-10673,2025-06-15,Roads,Udhna,Engineering,Resolved,Medium,7
+SMC-10674,2025-03-16,Roads,Varachha,Engineering,Resolved,Medium,7
+SMC-10675,2025-02-05,Water,Althan,Engineering,Resolved,Low,1
+SMC-10676,2024-02-16,Garbage,Pal,Electrical,Resolved,High,5
+SMC-10677,2024-08-20,Drainage,Varachha,Electrical,Pending,Medium,2
+SMC-10678,2024-10-31,Drainage,Varachha,Engineering,Pending,High,2
+SMC-10679,2025-06-09,Roads,Adajan,Water Works,Resolved,Low,7
+SMC-10680,2024-05-22,Garbage,Pal,Engineering,Pending,Low,1
+SMC-10681,2025-02-18,Garbage,Pal,Water Works,Pending,Low,5
+SMC-10682,2025-05-27,Streetlights,Pal,Water Works,Resolved,Low,2
+SMC-10683,2025-01-07,Roads,Adajan,Electrical,Resolved,Medium,4
+SMC-10684,2025-07-19,Roads,Varachha,Water Works,Resolved,Medium,3
+SMC-10685,2024-09-15,Roads,Adajan,Engineering,Pending,Medium,3
+SMC-10686,2025-10-17,Drainage,Vesu,Electrical,Resolved,Medium,2
+SMC-10687,2025-04-15,Garbage,Vesu,Health,Resolved,Medium,5
+SMC-10688,2024-01-12,Roads,Adajan,Health,Resolved,Medium,6
+SMC-10689,2024-11-25,Drainage,Pal,Electrical,Pending,Low,2
+SMC-10690,2024-12-23,Streetlights,Piplod,Engineering,Pending,Low,6
+SMC-10691,2025-02-11,Garbage,Varachha,Health,Resolved,Low,6
+SMC-10692,2025-10-29,Roads,Adajan,Health,In Progress,Low,5
+SMC-10693,2025-01-07,Roads,Adajan,Water Works,Pending,Medium,6
+SMC-10694,2024-01-08,Drainage,Adajan,Water Works,In Progress,High,4
+SMC-10695,2024-05-01,Roads,Piplod,Engineering,In Progress,High,5
+SMC-10696,2024-12-13,Roads,Piplod,Electrical,Pending,Medium,2
+SMC-10697,2025-11-06,Water,Udhna,Engineering,Resolved,Low,7
+SMC-10698,2024-03-30,Drainage,Vesu,Electrical,Resolved,High,4
+SMC-10699,2025-10-09,Roads,Althan,Health,Resolved,Low,1
+SMC-10700,2025-11-28,Water,Pal,Water Works,Resolved,High,3
+SMC-10701,2024-11-11,Drainage,Katargam,Engineering,Resolved,Medium,2
+SMC-10702,2024-06-26,Roads,Piplod,Engineering,Resolved,Medium,2
+SMC-10703,2025-06-23,Garbage,Althan,Electrical,In Progress,High,2
+SMC-10704,2024-02-10,Streetlights,Piplod,Electrical,Pending,High,4
+SMC-10705,2025-12-04,Garbage,Pal,Engineering,Pending,Medium,1
+SMC-10706,2025-05-16,Garbage,Katargam,Electrical,Resolved,Low,7
+SMC-10707,2024-05-24,Garbage,Udhna,Engineering,Resolved,Medium,5
+SMC-10708,2024-07-19,Drainage,Adajan,Engineering,Resolved,Medium,1
+SMC-10709,2025-12-24,Garbage,Udhna,Engineering,Resolved,Medium,4
+SMC-10710,2025-04-05,Garbage,Piplod,Health,Resolved,High,2
+SMC-10711,2025-07-11,Garbage,Udhna,Electrical,Resolved,Low,3
+SMC-10712,2025-06-30,Garbage,Althan,Water Works,In Progress,High,2
+SMC-10713,2024-09-09,Drainage,Varachha,Water Works,Resolved,Low,5
+SMC-10714,2025-01-24,Drainage,Piplod,Electrical,Resolved,Medium,6
+SMC-10715,2025-08-16,Roads,Piplod,Engineering,Resolved,Low,3
+SMC-10716,2024-09-12,Roads,Althan,Water Works,Resolved,High,2
+SMC-10717,2025-12-09,Drainage,Vesu,Water Works,Resolved,Medium,7
+SMC-10718,2025-03-25,Garbage,Katargam,Electrical,In Progress,High,3
+SMC-10719,2024-01-10,Roads,Adajan,Water Works,Resolved,High,6
+SMC-10720,2024-08-29,Streetlights,Althan,Engineering,Resolved,Medium,1
+SMC-10721,2024-09-07,Drainage,Katargam,Electrical,Resolved,High,4
+SMC-10722,2024-01-05,Garbage,Pal,Engineering,Resolved,Medium,2
+SMC-10723,2024-04-28,Roads,Katargam,Water Works,Resolved,High,5
+SMC-10724,2025-01-08,Roads,Pal,Water Works,Pending,Medium,1
+SMC-10725,2024-03-05,Roads,Althan,Engineering,Resolved,Low,2
+SMC-10726,2024-05-25,Garbage,Piplod,Health,Resolved,Medium,1
+SMC-10727,2024-08-11,Garbage,Piplod,Water Works,Resolved,Medium,5
+SMC-10728,2024-08-26,Garbage,Vesu,Health,Resolved,Medium,2
+SMC-10729,2024-06-25,Streetlights,Althan,Water Works,Pending,Low,6
+SMC-10730,2024-10-08,Water,Pal,Health,Resolved,Medium,6
+SMC-10731,2024-03-03,Garbage,Katargam,Health,Resolved,Medium,5
+SMC-10732,2024-08-04,Garbage,Katargam,Health,Resolved,Low,3
+SMC-10733,2025-11-19,Water,Pal,Engineering,Resolved,Low,5
+SMC-10734,2025-04-05,Garbage,Udhna,Health,Resolved,Medium,3
+SMC-10735,2025-09-01,Garbage,Vesu,Health,Resolved,Medium,2
+SMC-10736,2024-04-14,Streetlights,Varachha,Health,Resolved,Low,3
+SMC-10737,2024-04-08,Garbage,Piplod,Water Works,Pending,Medium,2
+SMC-10738,2025-05-25,Drainage,Adajan,Health,Resolved,High,2
+SMC-10739,2025-01-19,Streetlights,Katargam,Water Works,In Progress,High,7
+SMC-10740,2025-02-08,Roads,Adajan,Health,Resolved,Low,4
+SMC-10741,2025-06-01,Garbage,Varachha,Health,In Progress,Medium,2
+SMC-10742,2025-04-20,Garbage,Althan,Engineering,Pending,Low,3
+SMC-10743,2025-12-09,Water,Adajan,Water Works,Resolved,Medium,4
+SMC-10744,2025-10-06,Water,Varachha,Health,Pending,Medium,4
+SMC-10745,2025-03-12,Water,Piplod,Water Works,Resolved,High,2
+SMC-10746,2024-01-23,Garbage,Pal,Water Works,In Progress,High,5
+SMC-10747,2025-07-18,Water,Udhna,Electrical,Resolved,Low,5
+SMC-10748,2025-11-07,Streetlights,Piplod,Engineering,Resolved,Low,6
+SMC-10749,2025-12-14,Drainage,Katargam,Engineering,Resolved,Medium,4
+SMC-10750,2025-04-02,Streetlights,Varachha,Engineering,In Progress,Medium,2
+SMC-10751,2024-03-23,Water,Adajan,Electrical,Resolved,Medium,7
+SMC-10752,2024-05-24,Drainage,Katargam,Electrical,Resolved,Medium,5
+SMC-10753,2024-03-25,Drainage,Udhna,Engineering,Pending,Medium,7
+SMC-10754,2024-03-18,Roads,Pal,Electrical,Pending,High,2
+SMC-10755,2025-04-01,Garbage,Althan,Electrical,Resolved,Medium,2
+SMC-10756,2024-01-01,Drainage,Katargam,Electrical,Resolved,Low,4
+SMC-10757,2024-02-20,Roads,Althan,Engineering,Resolved,Low,7
+SMC-10758,2025-11-15,Water,Varachha,Engineering,Resolved,High,6
+SMC-10759,2025-12-17,Streetlights,Udhna,Engineering,Resolved,Low,4
+SMC-10760,2025-03-21,Water,Adajan,Electrical,In Progress,Medium,1
+SMC-10761,2025-03-24,Garbage,Udhna,Engineering,Resolved,Medium,7
+SMC-10762,2025-05-02,Garbage,Udhna,Electrical,Resolved,High,5
+SMC-10763,2024-02-03,Garbage,Vesu,Health,Resolved,Medium,5
+SMC-10764,2024-12-13,Drainage,Udhna,Electrical,Resolved,Medium,5
+SMC-10765,2024-04-04,Water,Udhna,Water Works,Resolved,Medium,3
+SMC-10766,2024-03-12,Streetlights,Piplod,Engineering,Resolved,Low,2
+SMC-10767,2025-07-04,Roads,Katargam,Engineering,Resolved,Low,4
+SMC-10768,2024-06-02,Streetlights,Adajan,Water Works,In Progress,Medium,5
+SMC-10769,2024-09-06,Water,Piplod,Electrical,Resolved,Low,1
+SMC-10770,2025-11-04,Roads,Piplod,Health,In Progress,Medium,5
+SMC-10771,2025-03-13,Water,Katargam,Water Works,Pending,High,6
+SMC-10772,2024-04-27,Roads,Katargam,Water Works,Resolved,Medium,2
+SMC-10773,2024-11-01,Garbage,Varachha,Electrical,Pending,High,7
+SMC-10774,2024-09-24,Drainage,Katargam,Engineering,Resolved,Medium,2
+SMC-10775,2024-02-23,Roads,Vesu,Electrical,Resolved,High,7
+SMC-10776,2024-08-23,Drainage,Vesu,Water Works,Pending,High,7
+SMC-10777,2025-01-23,Drainage,Piplod,Water Works,Resolved,Low,4
+SMC-10778,2025-02-04,Drainage,Althan,Engineering,Resolved,Medium,3
+SMC-10779,2025-09-15,Roads,Varachha,Engineering,Resolved,Medium,7
+SMC-10780,2024-10-29,Drainage,Althan,Engineering,Resolved,High,7
+SMC-10781,2024-07-25,Drainage,Althan,Electrical,Resolved,Medium,4
+SMC-10782,2024-08-16,Drainage,Piplod,Engineering,In Progress,Medium,5
+SMC-10783,2025-07-31,Roads,Pal,Water Works,Resolved,Low,6
+SMC-10784,2024-03-15,Garbage,Piplod,Water Works,Resolved,Medium,1
+SMC-10785,2025-03-10,Drainage,Adajan,Health,Resolved,High,4
+SMC-10786,2024-04-12,Garbage,Adajan,Electrical,Resolved,Medium,3
+SMC-10787,2025-02-25,Drainage,Katargam,Health,Resolved,High,4
+SMC-10788,2025-12-04,Water,Katargam,Water Works,In Progress,Medium,2
+SMC-10789,2024-11-01,Roads,Pal,Health,Resolved,Medium,5
+SMC-10790,2024-04-07,Drainage,Katargam,Water Works,Resolved,Low,5
+SMC-10791,2024-11-30,Streetlights,Adajan,Health,Pending,High,7
+SMC-10792,2025-03-10,Water,Althan,Engineering,Pending,Medium,5
+SMC-10793,2025-03-22,Streetlights,Piplod,Health,Resolved,High,5
+SMC-10794,2024-11-03,Water,Udhna,Engineering,Resolved,Medium,5
+SMC-10795,2024-09-05,Garbage,Vesu,Engineering,Resolved,Medium,5
+SMC-10796,2024-06-14,Garbage,Udhna,Electrical,Resolved,Low,1
+SMC-10797,2025-04-25,Roads,Udhna,Engineering,Resolved,High,3
+SMC-10798,2024-11-30,Garbage,Adajan,Engineering,Resolved,High,7
+SMC-10799,2025-06-25,Roads,Udhna,Health,In Progress,Medium,5
+SMC-10800,2024-04-15,Roads,Piplod,Water Works,Pending,High,7
+SMC-10801,2025-07-16,Drainage,Pal,Electrical,Resolved,High,3
+SMC-10802,2024-03-21,Water,Varachha,Engineering,Resolved,Medium,6
+SMC-10803,2024-05-12,Drainage,Katargam,Electrical,Resolved,High,5
+SMC-10804,2024-05-17,Roads,Varachha,Health,Resolved,High,7
+SMC-10805,2024-07-02,Water,Althan,Engineering,Resolved,Low,4
+SMC-10806,2025-02-04,Roads,Piplod,Health,Pending,Medium,7
+SMC-10807,2024-11-25,Streetlights,Piplod,Electrical,Resolved,High,5
+SMC-10808,2025-05-22,Garbage,Vesu,Health,Resolved,Medium,2
+SMC-10809,2024-03-09,Streetlights,Piplod,Electrical,Pending,Medium,1
+SMC-10810,2025-06-29,Drainage,Katargam,Health,Resolved,Medium,4
+SMC-10811,2024-02-22,Roads,Piplod,Electrical,Resolved,Medium,4
+SMC-10812,2025-03-25,Garbage,Udhna,Water Works,Resolved,High,2
+SMC-10813,2024-07-23,Roads,Vesu,Health,Resolved,Medium,5
+SMC-10814,2024-05-05,Garbage,Katargam,Health,In Progress,Medium,1
+SMC-10815,2024-02-12,Garbage,Pal,Water Works,Resolved,Medium,4
+SMC-10816,2024-04-20,Drainage,Pal,Water Works,Resolved,Low,1
+SMC-10817,2025-10-24,Roads,Pal,Health,Resolved,Medium,4
+SMC-10818,2024-07-01,Drainage,Pal,Water Works,In Progress,Medium,5
+SMC-10819,2024-04-04,Streetlights,Udhna,Engineering,Resolved,Medium,6
+SMC-10820,2025-01-08,Roads,Piplod,Electrical,Resolved,Medium,4
+SMC-10821,2025-06-03,Drainage,Varachha,Electrical,Resolved,High,6
+SMC-10822,2024-12-25,Garbage,Katargam,Electrical,Resolved,High,4
+SMC-10823,2025-11-26,Drainage,Udhna,Engineering,Resolved,Low,3
+SMC-10824,2024-10-07,Roads,Pal,Water Works,Resolved,Medium,5
+SMC-10825,2024-07-13,Streetlights,Althan,Water Works,Resolved,Medium,2
+SMC-10826,2024-07-13,Water,Piplod,Health,Resolved,Medium,6
+SMC-10827,2025-10-28,Roads,Varachha,Water Works,Pending,Medium,2
+SMC-10828,2024-04-02,Garbage,Althan,Health,Resolved,High,5
+SMC-10829,2025-11-02,Water,Vesu,Engineering,Resolved,Low,7
+SMC-10830,2024-03-01,Water,Althan,Electrical,Resolved,High,2
+SMC-10831,2025-09-25,Garbage,Vesu,Electrical,In Progress,Low,5
+SMC-10832,2024-02-20,Garbage,Vesu,Electrical,Resolved,Low,2
+SMC-10833,2025-02-06,Water,Pal,Water Works,Pending,Low,6
+SMC-10834,2024-01-05,Garbage,Vesu,Health,Pending,Medium,3
+SMC-10835,2025-04-10,Streetlights,Adajan,Health,Resolved,High,2
+SMC-10836,2025-08-26,Roads,Katargam,Engineering,In Progress,Medium,6
+SMC-10837,2025-11-12,Garbage,Katargam,Water Works,Resolved,Medium,4
+SMC-10838,2025-06-17,Water,Pal,Engineering,Resolved,Medium,5
+SMC-10839,2025-02-08,Roads,Adajan,Health,Pending,Low,1
+SMC-10840,2025-05-27,Roads,Althan,Health,Resolved,Medium,7
+SMC-10841,2025-10-06,Garbage,Udhna,Electrical,Resolved,Medium,1
+SMC-10842,2024-08-20,Garbage,Althan,Water Works,Resolved,Medium,5
+SMC-10843,2025-06-07,Drainage,Piplod,Health,Resolved,Medium,3
+SMC-10844,2024-12-11,Roads,Udhna,Electrical,Pending,Medium,2
+SMC-10845,2024-02-15,Drainage,Vesu,Water Works,Resolved,Low,3
+SMC-10846,2025-06-29,Water,Varachha,Engineering,Resolved,Medium,1
+SMC-10847,2024-03-18,Drainage,Udhna,Water Works,Resolved,Low,7
+SMC-10848,2025-12-30,Garbage,Varachha,Water Works,Resolved,Low,6
+SMC-10849,2024-03-13,Roads,Katargam,Health,Pending,Low,7
+SMC-10850,2024-09-05,Streetlights,Varachha,Health,Resolved,High,5
+SMC-10851,2024-02-16,Water,Katargam,Water Works,In Progress,Low,5
+SMC-10852,2024-04-30,Drainage,Adajan,Health,Resolved,High,3
+SMC-10853,2024-08-01,Garbage,Adajan,Health,Resolved,High,6
+SMC-10854,2024-08-26,Roads,Pal,Health,Resolved,Medium,3
+SMC-10855,2024-02-25,Water,Pal,Electrical,Resolved,Medium,2
+SMC-10856,2024-12-15,Water,Vesu,Electrical,Resolved,High,4
+SMC-10857,2024-04-16,Drainage,Udhna,Water Works,Resolved,High,6
+SMC-10858,2024-02-17,Water,Vesu,Health,Resolved,High,4
+SMC-10859,2025-07-26,Water,Katargam,Electrical,In Progress,Low,7
+SMC-10860,2024-12-02,Garbage,Vesu,Water Works,Resolved,High,2
+SMC-10861,2024-01-26,Roads,Varachha,Health,Resolved,High,4
+SMC-10862,2024-09-13,Garbage,Katargam,Engineering,Resolved,Medium,1
+SMC-10863,2024-01-08,Garbage,Pal,Health,Resolved,Medium,7
+SMC-10864,2025-09-16,Water,Adajan,Health,Resolved,Low,4
+SMC-10865,2024-09-09,Roads,Pal,Electrical,Pending,High,2
+SMC-10866,2025-11-22,Roads,Udhna,Water Works,In Progress,Medium,4
+SMC-10867,2025-12-19,Garbage,Katargam,Water Works,Resolved,Medium,5
+SMC-10868,2024-10-29,Roads,Katargam,Electrical,Resolved,Low,3
+SMC-10869,2025-09-30,Garbage,Varachha,Health,Resolved,Medium,1
+SMC-10870,2024-02-25,Garbage,Udhna,Engineering,Resolved,Low,5
+SMC-10871,2025-12-26,Drainage,Adajan,Health,Resolved,High,5
+SMC-10872,2025-06-09,Garbage,Althan,Health,Resolved,Medium,2
+SMC-10873,2025-04-18,Drainage,Katargam,Engineering,Resolved,Medium,3
+SMC-10874,2024-01-28,Garbage,Katargam,Electrical,Resolved,Low,3
+SMC-10875,2024-03-18,Garbage,Varachha,Water Works,Pending,High,6
+SMC-10876,2024-08-03,Garbage,Vesu,Electrical,Resolved,High,7
+SMC-10877,2025-01-20,Drainage,Piplod,Electrical,Resolved,Medium,1
+SMC-10878,2024-12-30,Drainage,Adajan,Health,Resolved,High,7
+SMC-10879,2025-10-27,Roads,Pal,Water Works,Resolved,High,2
+SMC-10880,2025-06-09,Roads,Udhna,Water Works,In Progress,Low,1
+SMC-10881,2025-11-29,Water,Katargam,Electrical,Pending,Medium,6
+SMC-10882,2024-11-07,Garbage,Katargam,Engineering,Pending,Medium,4
+SMC-10883,2024-01-07,Roads,Pal,Electrical,Resolved,Low,5
+SMC-10884,2024-01-03,Water,Adajan,Engineering,Pending,Medium,1
+SMC-10885,2025-09-14,Drainage,Piplod,Water Works,Resolved,High,7
+SMC-10886,2024-12-28,Roads,Vesu,Electrical,Pending,High,5
+SMC-10887,2025-05-22,Streetlights,Katargam,Health,Resolved,Medium,2
+SMC-10888,2024-09-30,Water,Piplod,Electrical,In Progress,Medium,7
+SMC-10889,2025-05-20,Garbage,Adajan,Water Works,In Progress,Medium,4
+SMC-10890,2024-01-15,Drainage,Pal,Health,Pending,High,2
+SMC-10891,2024-07-10,Drainage,Varachha,Health,Resolved,Medium,4
+SMC-10892,2025-09-22,Roads,Vesu,Engineering,Resolved,Low,4
+SMC-10893,2025-04-29,Roads,Udhna,Health,Pending,Low,5
+SMC-10894,2024-01-28,Roads,Katargam,Health,Resolved,Low,2
+SMC-10895,2025-12-14,Drainage,Adajan,Electrical,Pending,Low,2
+SMC-10896,2024-02-08,Roads,Varachha,Water Works,Resolved,Medium,1
+SMC-10897,2024-09-29,Water,Udhna,Engineering,Resolved,Low,7
+SMC-10898,2024-08-18,Drainage,Althan,Electrical,In Progress,High,2
+SMC-10899,2024-03-26,Garbage,Adajan,Health,Resolved,Medium,1
+SMC-10900,2025-04-18,Drainage,Adajan,Health,Resolved,Medium,3
+SMC-10901,2024-05-05,Garbage,Udhna,Engineering,Resolved,High,3
+SMC-10902,2025-06-20,Drainage,Varachha,Water Works,Resolved,Low,3
+SMC-10903,2024-05-24,Drainage,Althan,Engineering,Pending,Low,6
+SMC-10904,2025-06-08,Garbage,Piplod,Electrical,Resolved,Medium,2
+SMC-10905,2024-07-30,Roads,Piplod,Engineering,In Progress,Low,6
+SMC-10906,2024-01-25,Garbage,Pal,Health,Pending,High,7
+SMC-10907,2025-08-02,Garbage,Varachha,Electrical,Resolved,Medium,2
+SMC-10908,2025-01-28,Roads,Vesu,Health,Pending,Medium,1
+SMC-10909,2024-03-07,Roads,Katargam,Water Works,Resolved,Medium,6
+SMC-10910,2024-08-20,Streetlights,Udhna,Health,Resolved,Low,6
+SMC-10911,2024-04-18,Roads,Pal,Health,In Progress,Low,7
+SMC-10912,2024-05-25,Roads,Althan,Engineering,Resolved,Low,6
+SMC-10913,2024-04-20,Drainage,Udhna,Health,Resolved,Medium,4
+SMC-10914,2024-08-15,Garbage,Udhna,Electrical,Resolved,Low,1
+SMC-10915,2024-04-20,Streetlights,Varachha,Electrical,Resolved,High,3
+SMC-10916,2025-04-14,Drainage,Katargam,Water Works,Resolved,Low,1
+SMC-10917,2024-02-03,Water,Vesu,Electrical,Pending,Medium,4
+SMC-10918,2025-09-14,Garbage,Piplod,Engineering,Resolved,High,7
+SMC-10919,2025-01-03,Roads,Adajan,Water Works,Resolved,Medium,7
+SMC-10920,2025-08-17,Roads,Adajan,Electrical,Resolved,High,2
+SMC-10921,2025-07-07,Water,Udhna,Engineering,Resolved,High,1
+SMC-10922,2025-02-28,Garbage,Piplod,Electrical,Resolved,Medium,7
+SMC-10923,2025-09-04,Roads,Piplod,Electrical,Resolved,High,6
+SMC-10924,2025-06-01,Streetlights,Katargam,Health,Resolved,High,7
+SMC-10925,2025-11-22,Roads,Althan,Electrical,Resolved,High,7
+SMC-10926,2024-10-08,Roads,Althan,Electrical,Resolved,Medium,7
+SMC-10927,2024-11-15,Garbage,Pal,Engineering,Resolved,High,7
+SMC-10928,2025-03-18,Streetlights,Varachha,Engineering,In Progress,Medium,3
+SMC-10929,2024-11-10,Garbage,Katargam,Health,In Progress,High,3
+SMC-10930,2025-01-11,Water,Katargam,Electrical,Resolved,Low,2
+SMC-10931,2024-10-15,Water,Varachha,Health,In Progress,Low,7
+SMC-10932,2025-03-12,Garbage,Piplod,Electrical,Pending,Medium,1
+SMC-10933,2025-10-23,Drainage,Althan,Water Works,Resolved,Low,4
+SMC-10934,2024-10-03,Garbage,Althan,Water Works,Resolved,Low,2
+SMC-10935,2025-12-10,Garbage,Piplod,Health,Pending,Low,1
+SMC-10936,2025-08-04,Water,Althan,Health,Resolved,Medium,7
+SMC-10937,2025-05-17,Water,Udhna,Health,Resolved,High,5
+SMC-10938,2025-09-15,Drainage,Katargam,Engineering,Pending,Medium,7
+SMC-10939,2025-05-30,Roads,Adajan,Engineering,Resolved,Medium,3
+SMC-10940,2024-12-15,Garbage,Varachha,Engineering,Resolved,Medium,4
+SMC-10941,2025-03-21,Garbage,Althan,Health,In Progress,Medium,6
+SMC-10942,2024-12-15,Garbage,Pal,Electrical,Resolved,Low,4
+SMC-10943,2025-08-29,Garbage,Althan,Water Works,Resolved,Low,6
+SMC-10944,2025-10-25,Roads,Althan,Health,Resolved,High,4
+SMC-10945,2024-05-16,Roads,Vesu,Engineering,Resolved,High,3
+SMC-10946,2024-08-30,Roads,Udhna,Engineering,Pending,High,6
+SMC-10947,2025-06-26,Garbage,Varachha,Health,Resolved,Low,1
+SMC-10948,2024-02-09,Roads,Vesu,Health,Resolved,Medium,6
+SMC-10949,2024-08-16,Water,Vesu,Engineering,Resolved,Medium,2
+SMC-10950,2025-07-01,Garbage,Pal,Electrical,Resolved,Medium,1
+SMC-10951,2024-08-10,Streetlights,Katargam,Engineering,Resolved,Medium,2
+SMC-10952,2024-01-06,Water,Pal,Engineering,Pending,Medium,7
+SMC-10953,2024-11-17,Garbage,Katargam,Health,Resolved,Medium,4
+SMC-10954,2025-04-12,Water,Katargam,Electrical,Resolved,Low,1
+SMC-10955,2024-03-15,Drainage,Varachha,Engineering,Resolved,Low,4
+SMC-10956,2024-01-04,Drainage,Althan,Engineering,Pending,Low,7
+SMC-10957,2025-10-07,Roads,Varachha,Water Works,In Progress,Low,5
+SMC-10958,2024-04-27,Roads,Udhna,Health,In Progress,Medium,4
+SMC-10959,2025-08-28,Roads,Katargam,Water Works,Pending,Medium,7
+SMC-10960,2025-05-18,Roads,Vesu,Water Works,Pending,Low,4
+SMC-10961,2025-07-27,Drainage,Althan,Engineering,Resolved,Low,7
+SMC-10962,2025-03-16,Drainage,Adajan,Health,Resolved,High,2
+SMC-10963,2024-07-12,Roads,Udhna,Electrical,Resolved,Medium,7
+SMC-10964,2025-12-15,Water,Varachha,Engineering,Pending,High,6
+SMC-10965,2025-01-26,Garbage,Pal,Electrical,In Progress,Medium,5
+SMC-10966,2024-01-26,Garbage,Udhna,Electrical,Resolved,Medium,4
+SMC-10967,2025-03-10,Water,Udhna,Health,In Progress,Medium,7
+SMC-10968,2024-06-21,Roads,Althan,Water Works,Resolved,High,7
+SMC-10969,2024-10-26,Garbage,Udhna,Health,Resolved,Medium,4
+SMC-10970,2025-10-06,Garbage,Udhna,Electrical,Resolved,Low,5
+SMC-10971,2024-11-21,Garbage,Adajan,Engineering,Resolved,High,5
+SMC-10972,2025-02-13,Streetlights,Piplod,Electrical,Resolved,Medium,7
+SMC-10973,2024-04-27,Drainage,Pal,Engineering,Resolved,Medium,1
+SMC-10974,2025-12-24,Streetlights,Pal,Engineering,Resolved,Low,2
+SMC-10975,2024-08-12,Drainage,Pal,Health,Resolved,High,5
+SMC-10976,2025-06-15,Roads,Katargam,Electrical,Pending,Low,5
+SMC-10977,2024-04-22,Roads,Vesu,Water Works,Pending,Medium,3
+SMC-10978,2024-05-19,Drainage,Piplod,Electrical,In Progress,Low,6
+SMC-10979,2025-07-12,Garbage,Pal,Electrical,Resolved,Low,5
+SMC-10980,2024-01-01,Streetlights,Udhna,Water Works,Resolved,High,2
+SMC-10981,2024-03-30,Water,Udhna,Health,Pending,High,6
+SMC-10982,2025-10-15,Roads,Pal,Electrical,Resolved,Medium,6
+SMC-10983,2024-11-15,Streetlights,Althan,Electrical,Resolved,Medium,4
+SMC-10984,2025-07-03,Water,Pal,Engineering,Resolved,High,4
+SMC-10985,2024-05-18,Drainage,Udhna,Electrical,Resolved,High,4
+SMC-10986,2025-05-25,Garbage,Katargam,Water Works,Resolved,Medium,4
+SMC-10987,2024-09-15,Roads,Varachha,Engineering,Resolved,High,3
+SMC-10988,2025-11-03,Roads,Varachha,Health,Resolved,High,5
+SMC-10989,2025-11-20,Garbage,Piplod,Engineering,Resolved,Medium,4
+SMC-10990,2024-01-10,Garbage,Piplod,Water Works,Resolved,High,7
+SMC-10991,2024-09-17,Water,Pal,Water Works,Resolved,Medium,1
+SMC-10992,2025-10-11,Garbage,Adajan,Engineering,Resolved,Medium,4
+SMC-10993,2024-06-20,Drainage,Pal,Health,Resolved,Medium,5
+SMC-10994,2024-01-13,Streetlights,Althan,Engineering,Resolved,Low,4
+SMC-10995,2024-06-16,Water,Pal,Health,Resolved,Medium,3
+SMC-10996,2025-10-03,Garbage,Piplod,Engineering,Resolved,Medium,2
+SMC-10997,2025-08-18,Water,Varachha,Water Works,Resolved,Medium,2
+SMC-10998,2024-11-16,Garbage,Udhna,Electrical,Resolved,Low,5
+SMC-10999,2024-11-14,Garbage,Pal,Electrical,In Progress,Low,7
+SMC-11000,2025-09-04,Drainage,Udhna,Health,Resolved,Low,2
